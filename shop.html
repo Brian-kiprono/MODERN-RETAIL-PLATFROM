@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NEBULA RETAIL | Shop - All Products</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="stars-wrapper" id="starsContainer"></div>
+
+<div class="app-container">
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fas fa-gem"></i> NEBULA<span style="color:#7aa9ff">RETAIL</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button class="cart-icon" id="openCartBtn"><i class="fas fa-shopping-bag"></i> <span id="cartCountBadge">0</span></button>
+    </div>
+  </nav>
+
+  <!-- Shop Header -->
+  <div class="page-header">
+    <h1>Our Collection</h1>
+    <p>Curated with precision, designed for the future</p>
+  </div>
+
+  <!-- Category Filters -->
+  <div class="filters-section">
+    <button class="filter-btn active" data-category="all">All Products</button>
+    <button class="filter-btn" data-category="audio">Audio</button>
+    <button class="filter-btn" data-category="wearables">Wearables</button>
+    <button class="filter-btn" data-category="gadgets">Gadgets</button>
+    <button class="filter-btn" data-category="accessories">Accessories</button>
+    <button class="filter-btn" data-category="tech">Tech</button>
+  </div>
+
+  <!-- Products Grid -->
+  <div id="allProductsContainer" class="products-grid"></div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>NEBULA RETAIL</h4>
+        <p>Redefining commerce with futuristic technology and unparalleled design.</p>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-discord"></i>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Returns Policy</a>
+      </div>
+    </div>
+    <p>© 2026 NEBULA RETAIL — Futuristic commerce, zero latency.</p>
+  </footer>
+</div>
+
+<div id="cartSidebar" class="cart-overlay">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+    <button class="close-cart" id="closeCartBtn">&times;</button>
+  </div>
+  <div id="cartItemsList" class="cart-items">
+    <div style="text-align:center; padding:2rem;">Your cart is empty, but full of potential ✨</div>
+  </div>
+  <div class="cart-total">
+    <span>Total: </span><strong id="cartTotalPrice">$0.00</strong>
+    <button class="btn btn-primary" style="width:100%; margin-top: 1rem;" id="checkoutMockBtn">Proceed to Checkout →</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

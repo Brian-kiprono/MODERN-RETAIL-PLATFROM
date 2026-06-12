@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NEBULA RETAIL | Home - Modern Commerce Experience</title>
+  
+  <!-- External Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="stars-wrapper" id="starsContainer"></div>
+
+<div class="app-container">
+  <!-- Navigation Bar - Shared across all pages -->
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fas fa-gem"></i> NEBULA<span style="color:#7aa9ff">RETAIL</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button class="cart-icon" id="openCartBtn"><i class="fas fa-shopping-bag"></i> <span id="cartCountBadge">0</span></button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="hero-section glass-card">
+    <div class="hero-text">
+      <div class="hero-badge"><i class="fas fa-bolt"></i> FLASH SALE — UP TO 40% OFF</div>
+      <h1>Where Innovation<br>Meets <span style="color:#b0c4ff">Style</span></h1>
+      <p>Experience the next generation of retail — ultra smooth, interstellar designs and zero friction checkout. Join the cosmic revolution today.</p>
+      <div class="btn-group">
+        <a href="shop.html" class="btn btn-primary"><i class="fas fa-meteor"></i> Shop Now</a>
+        <a href="about.html" class="btn"><i class="fas fa-chart-line"></i> Our Story</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card"><i class="fas fa-shipping-fast"></i><h3>Free Express</h3><small>Worldwide</small></div>
+      <div class="stat-card"><i class="fas fa-award"></i><h3>24/7 Support</h3><small>Concierge</small></div>
+      <div class="stat-card"><i class="fas fa-users"></i><h3>10k+</h3><small>Happy Customers</small></div>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <h2 class="section-title"><i class="fas fa-crown"></i> Why NebulaEdge</h2>
+  <div class="feature-grid glass-card">
+    <div class="feature-item"><i class="fas fa-infinity"></i><h3>Infinite Warranty</h3><p>Zero worries, forever</p></div>
+    <div class="feature-item"><i class="fas fa-microchip"></i><h3>AI Curation</h3><p>Smart recommendations</p></div>
+    <div class="feature-item"><i class="fas fa-glasses"></i><h3>AR Try-On</h3><p>Immersive preview</p></div>
+    <div class="feature-item"><i class="fas fa-bolt"></i><h3>Instant Checkout</h3><p>One-click purchase</p></div>
+  </div>
+
+  <!-- Featured Products Preview -->
+  <h2 class="section-title"><i class="fas fa-fire"></i> Featured Collection</h2>
+  <div id="featuredProductsContainer" class="products-grid"></div>
+  
+  <div style="text-align: center; margin: 1rem 0 3rem;">
+    <a href="shop.html" class="btn btn-primary">View All Products <i class="fas fa-arrow-right"></i></a>
+  </div>
+
+  <!-- Testimonials Section -->
+  <h2 class="section-title"><i class="fas fa-star"></i> Cosmic Reviews</h2>
+  <div class="testimonials-grid">
+    <div class="testimonial-card glass-card">
+      <i class="fas fa-quote-left"></i>
+      <p>"Absolutely stellar quality! The AR try-on feature changed how I shop forever."</p>
+      <h4>— Sarah Chen</h4>
+      <div class="stars">★★★★★</div>
+    </div>
+    <div class="testimonial-card glass-card">
+      <i class="fas fa-quote-left"></i>
+      <p>"Fastest delivery I've ever experienced. The products are out of this world!"</p>
+      <h4>— Marcus Rodriguez</h4>
+      <div class="stars">★★★★★</div>
+    </div>
+    <div class="testimonial-card glass-card">
+      <i class="fas fa-quote-left"></i>
+      <p>"Customer support is 10/10. They truly care about their community."</p>
+      <h4>— Priya Patel</h4>
+      <div class="stars">★★★★★</div>
+    </div>
+  </div>
+
+  <!-- Newsletter -->
+  <div class="newsletter-box">
+    <i class="fas fa-paper-plane" style="font-size: 2rem;"></i>
+    <h3>Get early access + cosmic discounts</h3>
+    <div class="newsletter-group">
+      <input type="email" id="newsEmail" placeholder="your@email.space">
+      <button class="btn btn-primary" id="subscribeBtn">Subscribe <i class="fas fa-arrow-right"></i></button>
+    </div>
+    <small style="opacity:0.6">No spam, only stellar offers.</small>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>NEBULA RETAIL</h4>
+        <p>Redefining commerce with futuristic technology and unparalleled design.</p>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-discord"></i>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Returns Policy</a>
+      </div>
+    </div>
+    <p>© 2026 NEBULA RETAIL — Futuristic commerce, zero latency.</p>
+  </footer>
+</div>
+
+<!-- Cart Sidebar -->
+<div id="cartSidebar" class="cart-overlay">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+    <button class="close-cart" id="closeCartBtn">&times;</button>
+  </div>
+  <div id="cartItemsList" class="cart-items">
+    <div style="text-align:center; padding:2rem;">Your cart is empty, but full of potential ✨</div>
+  </div>
+  <div class="cart-total">
+    <span>Total: </span><strong id="cartTotalPrice">$0.00</strong>
+    <button class="btn btn-primary" style="width:100%; margin-top: 1rem;" id="checkoutMockBtn">Proceed to Checkout →</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NEBULA RETAIL | About - Our Story</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="stars-wrapper" id="starsContainer"></div>
+
+<div class="app-container">
+  <nav class="navbar">
+    <div class="logo">
+      <i class="fas fa-gem"></i> NEBULA<span style="color:#7aa9ff">RETAIL</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+      <button class="cart-icon" id="openCartBtn"><i class="fas fa-shopping-bag"></i> <span id="cartCountBadge">0</span></button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h1>Our Cosmic Journey</h1>
+    <p>Born from stardust, built for the future</p>
+  </div>
+
+  <!-- About Story -->
+  <div class="about-story glass-card">
+    <div class="story-content">
+      <h2><i class="fas fa-rocket"></i> The Nebula Vision</h2>
+      <p>Founded in 2024, Nebula Retail emerged from a simple belief: shopping should be magical, seamless, and inspiring. We combine cutting-edge technology with human-centered design to create experiences that feel like stepping into the future.</p>
+      <p>Our team of innovators, designers, and engineers work tirelessly to bring you products that not only perform but also inspire. Every item in our collection is vetted for quality, sustainability, and innovation.</p>
+      <div class="mission-stats">
+        <div><strong>50k+</strong><br>Products Shipped</div>
+        <div><strong>150+</strong><br>Team Members</div>
+        <div><strong>12</strong><br>Countries Served</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Values Section -->
+  <h2 class="section-title"><i class="fas fa-heart"></i> Our Core Values</h2>
+  <div class="values-grid">
+    <div class="value-card glass-card">
+      <i class="fas fa-leaf"></i>
+      <h3>Sustainability</h3>
+      <p>Eco-friendly packaging and carbon-neutral shipping for a better tomorrow.</p>
+    </div>
+    <div class="value-card glass-card">
+      <i class="fas fa-code-branch"></i>
+      <h3>Innovation First</h3>
+      <p>Always pushing boundaries with AR, AI, and next-gen retail tech.</p>
+    </div>
+    <div class="value-card glass-card">
+      <i class="fas fa-hand-heart"></i>
+      <h3>Community Driven</h3>
+      <p>We listen, we adapt, we grow together with our customers.</p>
+    </div>
+  </div>
+
+  <!-- Team Section -->
+  <h2 class="section-title"><i class="fas fa-users"></i> Meet the Dreamers</h2>
+  <div class="team-grid">
+    <div class="team-card glass-card">
+      <div class="team-avatar"><i class="fas fa-user-astronaut"></i></div>
+      <h3>Alex Morgan</h3>
+      <p>CEO & Founder</p>
+    </div>
+    <div class="team-card glass-card">
+      <div class="team-avatar"><i class="fas fa-user-ninja"></i></div>
+      <h3>Jordan Lee</h3>
+      <p>Creative Director</p>
+    </div>
+    <div class="team-card glass-card">
+      <div class="team-avatar"><i class="fas fa-user-robot"></i></div>
+      <h3>Casey Wong</h3>
+      <p>Tech Innovation Lead</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>NEBULA RETAIL</h4>
+        <p>Redefining commerce with futuristic technology and unparalleled design.</p>
+        <div class="social-icons">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-discord"></i>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+      <div class="footer-section">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Returns Policy</a>
+      </div>
+    </div>
+    <p>© 2026 NEBULA RETAIL — Futuristic commerce, zero latency.</p>
+  </footer>
+</div>
+
+<div id="cartSidebar" class="cart-overlay">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+    <button class="close-cart" id="closeCartBtn">&times;</button>
+  </div>
+  <div id="cartItemsList" class="cart-items">
+    <div style="text-align:center; padding:2rem;">Your cart is empty, but full of potential ✨</div>
+  </div>
+  <div class="cart-total">
+    <span>Total: </span><strong id="cartTotalPrice">$0.00</strong>
+    <button class="btn btn-primary" style="width:100%; margin-top: 1rem;" id="checkoutMockBtn">Proceed to Checkout →</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
